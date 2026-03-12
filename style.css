@@ -1,0 +1,62 @@
+td{
+width: 5%;
+height: 8vh;
+
+}
+table{
+    width: 100%;
+}
+h2{
+    margin: 0%;
+}
+.elemento{border: solid;}
+
+.elementomt{
+background-color: rgb(245, 147, 164);
+width: 5%;
+border: 3px solid black;
+}
+.elementonmt{
+    background-color: rgb(233, 250, 227);
+    width: 5%;
+    border: 3px solid black;
+    }
+    .elementogn{
+        background-color: rgb(192, 198, 255);
+        width: 5%;
+        border: 3px solid black;
+        }   
+        .elementoma{
+            background-color: rgb(255, 218, 138);
+            width: 5%;
+            border: 3px solid black;
+            }
+            .elementomta{
+                background-color: rgb(255, 240, 35);
+                width: 5%;
+                border: 3px solid black;
+                }
+                .elementoot{
+                    background-color: rgb(192, 246, 255);
+                    width: 5%;
+                    border: 3px solid black;
+                    }.elementost{
+                        background-color: rgb(101, 228, 190);
+                        width: 5%;
+                        border: 3px solid black;
+                        }
+                        .elementonot{
+                            background-color:   rgb(227, 255, 221);
+                            width: 5%;
+                            border: 3px solid black;
+                            }
+                            .elementoh{
+                                background-color: rgb(105, 213, 255);
+                                width: 5%;
+                                border: 3px solid black;
+                                }
+                                .elementol{
+                                    background-color:   rgb(255, 224, 248);
+                                    width: 5%;
+                                    border: 3px solid black;
+                                }
